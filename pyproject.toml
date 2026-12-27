@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-board-cli"
+version = "0.1.0"
+description = "Local messages, atomic task claims and review handoffs for coding agents in Git worktrees."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+agent-board = "agent_board.cli:main"
+
+[project.urls]
+Repository = "https://github.com/shaikhakif25/agent-board"
+
+[tool.setuptools]
+packages = ["agent_board"]
+
+[tool.setuptools.package-data]
+agent_board = ["room.html"]
